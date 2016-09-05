@@ -1,6 +1,3 @@
-# CSCI 446 A.I. Lab 1
-## Artificial Intelligence 
-## Project #1 
 ### Search, Constraint Satisfaction, and Graph Coloring 
 The purpose of this assignment is to give you an introduction to artificial intelligence from the perspectiveof search. Being that this is a team project, several elements will need to be implemented. This project is avariation and extension of the problem in the textbook (Russell & Norvig, 6.10).  
 For this project, you need to write a “problem generator” whereby you will create several graphs of various sizes to solve instances of the graph-coloring problem. For your graph generator, scatter n points on the unitsquare (where n will be provided as input), select some point X at random and connect X by a straight line to the nearest point Y such that X is not already connected to Y and line crosses no other line. Repeat the previous step until no more connections are possible. The points represent regions on the map, and the linesconnect neighbors.  
