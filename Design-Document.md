@@ -1,0 +1,1 @@
+Write a design document that outlines the architecture of your software (a UML class diagram is encour-aged but not required), design decisions made in implementing your algorithms, and the experimentaldesign for testing the results.
