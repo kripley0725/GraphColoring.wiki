@@ -1,4 +1,3 @@
 Classes  
-Methods  
-Basic Flow  
+Methods   
 Design Document  
